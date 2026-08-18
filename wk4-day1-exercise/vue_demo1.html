@@ -8,14 +8,20 @@
 </head>
 <body>
 
+<h2>VUE Demo - Melany</h2>
+
 <div id="vueapp">
-    
+    {{ greeting }}
 </div>
 
 <script>
-
+    var app = new Vue({
+        el: '#vueapp',
+        data: {
+            greeting: 'Hello World!'
+        }
+    });
 </script>
     
 </body>
 </html>
-
